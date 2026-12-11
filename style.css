@@ -205,6 +205,7 @@ a {
   text-underline-offset: 0.25em;
 
   /* La couleur change en 200 ms (R5) */
+  /* Une durée de transition plus courte change qyuasiment instantanément de couleur, une plus longue peut-être plus agréable */
   transition: color 200ms ease;
 }
 
@@ -230,7 +231,7 @@ a:focus-visible {
 
   /* Le lien : plus de transition */
   .carte-lien {
-    
+
     /* none : le changement est immédiat */
     transition: none;
   }
